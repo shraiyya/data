@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [dataprofessor/data](https://github.com/dataprofessor/data). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Data Sets for Machine Learning Practice
 
 Name | Description | Source
